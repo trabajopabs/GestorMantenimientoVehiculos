@@ -1,0 +1,42 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Node.js ###
+backend/node_modules/
+backend/.env
+npm-debug.log
+yarn-error.log
+
+### Android / Jetpack Compose ###
+frontend-android/.gradle/
+frontend-android/.idea/
+frontend-android/local.properties
+frontend-android/caches/
+frontend-android/build/
+*.apk
+*.aab
+
+### MySQL dumps ###
+*.sql
+*.db
+
+### Logs ###
+*.log
+
+### Sistema ###
+.DS_Store
+Thumbs.db
+
+### VS Code ###
+.vscode/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
